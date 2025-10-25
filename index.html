@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Registration Form</title>
+</head>
+<body style="text-align: center; margin: 50px;">
+    
+    <div style="width: 500px; margin: 0 auto; padding: 20px; border: 1px solid #ccc;">
+        
+        <h1>Student Registration Form</h1>
+        
+        <form action="/register" method="post">
+            
+            <table border="0" width="100%" cellpadding="8" cellspacing="0" align="center">
+                
+                <tr>
+                    <td align="right" width="30%">Full Name:</td>
+                    <td align="left" width="70%">
+                        <input type="text" id="full-name" name="full_name" placeholder="Enter your full name">
+                    </td>
+                </tr>
+
+                <tr>
+                    <td align="right">Email:</td>
+                    <td align="left">
+                        <input type="email" id="email" name="email" placeholder="Enter valid email address">
+                    </td>
+                </tr>
+
+                <tr>
+                    <td align="right">Password:</td>
+                    <td align="left">
+                        <input type="password" id="password" name="password" placeholder="Enter password">
+                    </td>
+                </tr>
+
+                <tr>
+                    <td align="right">Gender:</td>
+                    <td align="left">
+                        <label>
+                            <input type="radio" name="gender" value="male"> Male
+                        </label>
+                        <label>
+                            <input type="radio" name="gender" value="female"> Female
+                        </label>
+                        <label>
+                            <input type="radio" name="gender" value="other"> Other
+                        </label>
+                    </td>
+                </tr>
+
+                <tr>
+                    <td align="right">Course:</td>
+                    <td align="left">
+                        <select id="course" name="course">
+                            <option value="" disabled selected>--Select Course--</option>
+                            <option value="cse">CSE</option>
+                            <option value="ece">ECE</option>
+                            <option value="mech">Mech</option>
+                        </select>
+                    </td>
+                </tr>
+
+                <tr>
+                    <td align="right">Contact No.:</td>
+                    <td align="left">
+                        <input type="tel" id="contact-no" name="contact_no" placeholder="Enter phone number">
+                    </td>
+                </tr>
+
+                <tr>
+                    <td align="right" valign="top">Address:</td>
+                    <td align="left">
+                        <textarea id="address" name="address" rows="5" cols="40" placeholder="Enter your address"></textarea>
+                    </td>
+                </tr>
+                
+                <tr>
+                    <td></td> <td align="left">
+                        <input type="submit" value="Register">
+                        <input type="reset" value="Clear">
+                    </td>
+                </tr>
+            </table>
+
+        </form>
+
+        <p style="margin-top: 50px; font-size: 0.9em; color: #555;">
+            &copy; 2025 Student Registration Portal!
+        </p>
+    </div>
+
+</body>
+</html>
+
+
+
+
+
+
+
+
+
+
+
+
